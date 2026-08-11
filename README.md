@@ -1,21 +1,6 @@
 # Pipeline-Pok-mon---Arquitetura-Medallion
 objetivo foi construir um pipeline completo para processamento de dados de Pokémon, estruturado sob a Arquitetura Medallion (Bronze, Silver e Gold) e totalmente integrado via Databricks Asset Bundles (DAB) para práticas de DevOps/CI/CD.
 
-pipeline_pokemon_bundle/
-├── README.md
-├── databricks.yml
-├── resources/
-│   └── pokemon_job.yml
-└── src/
-    ├── setup/
-    │   └── 00_setup_infraconfig.sql
-    ├── bronze/
-    │   └── 01_ingestao_.py
-    ├── silver/
-    │   └── 02_limpeza_.py
-    └── gold/
-        └── 03_agregacao_.py
-
 # ⚡ Pipeline Pokémon - Arquitetura Medallion no Databricks
 
 Este projeto implementa uma pipeline de engenharia de dados ponta a ponta utilizando a **Arquitetura Medallion** (Bronze, Silver, Gold) no **Databricks**, orquestrada e gerenciada através de **Databricks Asset Bundles (DAB)**.
